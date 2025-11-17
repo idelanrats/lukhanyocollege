@@ -1,0 +1,215 @@
+
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/vite.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Lukhanyo College - Grade R-12 Education Excellence in Johannesburg</title>
+    <meta name="description" content="Lukhanyo College provides comprehensive Grade R-12 education with CAPS compliance in Johannesburg, South Africa. Modern learning environment with integrated platforms for students, teachers, and administrators." />
+    <meta name="keywords" content="Lukhanyo College, Grade R-12 education, CAPS curriculum, IEB, Johannesburg schools, South African education, student dashboard, teacher tools, school management" />
+    <link rel="canonical" href="https://lukhanyo.school.za/" />
+    <meta name="last-modified" content="2024-01-15" />
+    
+    <!-- Lukhanyo College Geo Tags -->
+    <meta name="geo.region" content="ZA-GP" />
+    <meta name="geo.placename" content="Johannesburg, Gauteng, South Africa" />
+    <meta name="geo.position" content="-26.2041;28.0473" />
+    <meta name="ICBM" content="-26.2041, 28.0473" />
+    
+    <!-- Social Media Tags -->
+    <meta property="og:title" content="Lukhanyo College - Grade R-12 Education Excellence in Johannesburg" />
+    <meta property="og:description" content="Comprehensive Grade R-12 education platform supporting students, teachers, and administrators with modern learning tools and management systems in Johannesburg, South Africa." />
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://lukhanyo.school.za/" />
+    
+    <!-- Structured Data -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "EducationalOrganization",
+      "name": "Lukhanyo College",
+      "description": "Grade R-12 educational institution serving students from Grade R through Grade 12 with CAPS curriculum compliance",
+      "url": "https://lukhanyo.school.za/",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "14 Thabo Mbeki Street",
+        "addressLocality": "Sandton",
+        "addressRegion": "Gauteng",
+        "postalCode": "2196",
+        "addressCountry": "ZA"
+      },
+      "telephone": "+27 11 555 0000",
+      "email": "office@lukhanyo.school.za",
+      "educationalCredentialAwarded": "Grade R-12 Education",
+      "slogan": "Igniting the Future of South Africa"
+    }
+    </script>
+    
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Remix Icon -->
+    <link href="https://cdn.jsdelivr.net/npm/remixicon@3.5.0/fonts/remixicon.css" rel="stylesheet">
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    
+    <!-- Lukhanyo College Custom Styles -->
+    <style>
+      /* Developer Portfolio Notes:
+         - Scoped CSS variables for Lukhanyo College branding
+         - Fallback support for older browsers
+         - Performance optimized animations with reduced motion support
+         - WCAG AA compliant color contrast ratios
+      */
+      
+      /* CSS Variables for Lukhanyo College Theme */
+      :root {
+        --lukhanyo-primary: #0A2540;
+        --lukhanyo-accent: #FFD700;
+        --lukhanyo-white: #FFFFFF;
+        --lukhanyo-primary-rgb: 10, 37, 64;
+        --lukhanyo-accent-rgb: 255, 215, 0;
+      }
+      
+      /* Tailwind CSS Custom Classes */
+      .lukhanyo-primary { color: var(--lukhanyo-primary, #0A2540); }
+      .lukhanyo-accent { color: var(--lukhanyo-accent, #FFD700); }
+      .bg-lukhanyo-primary { background-color: var(--lukhanyo-primary, #0A2540); }
+      .bg-lukhanyo-accent { background-color: var(--lukhanyo-accent, #FFD700); }
+      .border-lukhanyo-primary { border-color: var(--lukhanyo-primary, #0A2540); }
+      .border-lukhanyo-accent { border-color: var(--lukhanyo-accent, #FFD700); }
+      .text-lukhanyo-primary { color: var(--lukhanyo-primary, #0A2540); }
+      .text-lukhanyo-accent { color: var(--lukhanyo-accent, #FFD700); }
+      
+      /* Fallback for browsers without CSS custom property support */
+      .lukhanyo-fallback-primary { color: #0A2540; }
+      .lukhanyo-fallback-accent { color: #FFD700; }
+      .lukhanyo-fallback-bg-primary { background-color: #0A2540; }
+      .lukhanyo-fallback-bg-accent { background-color: #FFD700; }
+      
+      /* Performance optimized animations */
+      @media (prefers-reduced-motion: no-preference) {
+        .lukhanyo-animate {
+          transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+        }
+      }
+      
+      /* High contrast mode support */
+      @media (prefers-contrast: high) {
+        :root {
+          --lukhanyo-primary: #000000;
+          --lukhanyo-accent: #FFFF00;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+    
+    <!-- Lukhanyo College Portal Simulation Script -->
+    <script>
+      /* Developer Portfolio Notes:
+         - Minimal vanilla JS for role-based login simulation
+         - No external dependencies for maximum compatibility
+         - Graceful degradation for JavaScript-disabled browsers
+         - Accessibility-first approach with ARIA support
+      */
+      
+      document.addEventListener('DOMContentLoaded', function() {
+        // Smooth scroll enhancement for Community Login CTA
+        const ctaButtons = document.querySelectorAll('[data-scroll-target]');
+        ctaButtons.forEach(button => {
+          button.addEventListener('click', function(e) {
+            e.preventDefault();
+            const targetId = this.getAttribute('data-scroll-target');
+            const targetElement = document.getElementById(targetId);
+            if (targetElement) {
+              targetElement.scrollIntoView({ 
+                behavior: 'smooth',
+                block: 'start'
+              });
+              // Focus management for accessibility
+              targetElement.focus();
+            }
+          });
+        });
+        
+        // Enhanced form validation for Community Login
+        const loginForms = document.querySelectorAll('[data-lukhanyo-form]');
+        loginForms.forEach(form => {
+          form.addEventListener('submit', function(e) {
+            const role = form.querySelector('[name="role"]')?.value;
+            const username = form.querySelector('[name="username"]')?.value;
+            const password = form.querySelector('[name="password"]')?.value;
+            
+            if (!role || !username || !password) {
+              e.preventDefault();
+              // Accessible error messaging
+              const errorMsg = form.querySelector('.error-message') || 
+                             document.createElement('div');
+              errorMsg.className = 'error-message text-red-600 text-sm mt-2';
+              errorMsg.setAttribute('role', 'alert');
+              errorMsg.textContent = 'Please fill in all required fields.';
+              
+              if (!form.querySelector('.error-message')) {
+                form.appendChild(errorMsg);
+              }
+            }
+          });
+        });
+        
+        // Progressive enhancement for animations
+        if (window.matchMedia('(prefers-reduced-motion: no-preference)').matches) {
+          // Add entrance animations only if user hasn't requested reduced motion
+          const animatedElements = document.querySelectorAll('.lukhanyo-animate-on-scroll');
+          const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+              if (entry.isIntersecting) {
+                entry.target.classList.add('animate-fade-in');
+              }
+            });
+          });
+          
+          animatedElements.forEach(el => observer.observe(el));
+        }
+      });
+    </script>
+    
+    <!-- Developer Portfolio Documentation -->
+    <!--
+    LUKHANYO COLLEGE INTEGRATION NOTES:
+    
+    Technical Implementation:
+    1. Append-Only Architecture: All new components added without modifying existing structure
+    2. Scoped CSS Variables: Lukhanyo branding isolated with CSS custom properties
+    3. Performance Optimized: Minimal JavaScript, CSS animations with reduced motion support
+    4. Accessibility Compliant: WCAG AA contrast ratios, semantic HTML, ARIA labels
+    5. Mobile-First Responsive: Tailwind utilities with custom breakpoints
+    
+    Component Structure:
+    - LukhanyoHeroStrip: Hero banner with animated orb and CTA
+    - AboutGovernanceSection: Mission/Vision with SGB and PTC contact details
+    - AcademicsSection: CAPS curriculum overview with grade clusters and extracurriculars
+    - CommunityLoginPortal: Role-based login simulation with dynamic dashboards
+    
+    Branding Implementation:
+    - Deep Navy Blue (#0A2540) for primary elements
+    - Rich Gold (#FFD700) for accents and CTAs
+    - Subtle SA flag color accents for local identity
+    - Inter/Poppins typography for modern readability
+    
+    Fallback Strategy:
+    - CSS custom properties with fallback values
+    - Static PNG/CSS animations as Lottie/SVG alternatives
+    - Progressive enhancement for JavaScript features
+    - Graceful degradation for older browsers
+    
+    SEO & Local Optimization:
+    - Geo-tags for Johannesburg location
+    - Structured data for educational organization
+    - CAPS curriculum and Grade R-12 terminology
+    - Local contact information and addresses
+    -->
+  </body>
+</html>
